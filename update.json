@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "3.2",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.2/Grzybobranie-v3.2.apk",
-  "sha256": "7a07af0a72dcd99b7409c3cecbbddaadd5879da255422a5e1374b2c21cb8afc3",
-  "notes": "Poprawka sprawdzania aktualizacji: informacje o nowej wersji pobierane z dwóch niezależnych źródeł GitHuba, więc cache serwera nie ukryje już nowej wersji. Ręczne sprawdzenie pokazuje też wersję serwera."
+  "versionCode": 36,
+  "versionName": "3.3",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.3/Grzybobranie-v3.3.apk",
+  "sha256": "9c4861f780da184431fab4eab4c33bf292ce19c182bc329310cc306ea039967a",
+  "notes": "Poprawka izolacji grup: po zmianie klucza w śledzeniu zostają tylko osoby i punkty aktywnej grupy. Spóźnione pakiety i publikacje poprzedniej grupy są odrzucane, a powrót do klucza przywraca jego osoby i punkty."
 }
