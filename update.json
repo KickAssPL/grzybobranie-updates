@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.6/Grzybobranie-v2.6.apk",
-  "sha256": "98fec6ca92ce50d63a67965732836d492f29ab5c72441c1fbb61c12e483ed189",
-  "notes": "Decyzje Konrada o cudzych zmianach punktów POI: każda ingerencja innego użytkownika jest zapamiętywana i czeka na zatwierdzenie albo odrzucenie; odrzucenie cofa punkt do poprzedniego stanu dla całej grupy, a po decyzji dane zmiany są usuwane z pamięci."
+  "versionCode": 30,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.7/Grzybobranie-v2.7.apk",
+  "sha256": "4836ac9bc024cba3346f4a99c6eee899f94b7da3453f1cd424ac6178e3386a26",
+  "notes": "Dymki opisu przy nakładających się punktach POI, pamięć nazwanych kluczy dostępu do grup (jedna aplikacja do różnych grup, zarządzanie kluczami w dialogu Grupa) oraz izolacja punktów i osób między grupami — zmiana klucza nie przenosi już punktów POI do innej grupy."
 }
