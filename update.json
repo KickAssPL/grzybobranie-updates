@@ -2,6 +2,6 @@
   "versionCode": 25,
   "versionName": "2.2",
   "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.2/Grzybobranie-v2.2.apk",
-  "sha256": "fdb9963f473c0e753684f792cac95ad521667a8a7242f13a47d8b33f78f06683",
-  "notes": "Poprawka wykrywania aktualizacji: omijanie cache przy sprawdzaniu wersji, automatyczne sprawdzanie co godzinę. Zawiera pinezkę punktu z v2.1."
+  "sha256": "ad2c7a1f762fe586c8e25d5510d00411a3f23f2de811e85bd734aff5c2413f53",
+  "notes": "Poprawka wykrywania aktualizacji: omijanie cache przy sprawdzaniu wersji, automatyczne sprawdzanie raz na dobę. Zawiera pinezkę punktu z v2.1."
 }
