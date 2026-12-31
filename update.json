@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "3.3",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.3/Grzybobranie-v3.3.apk",
-  "sha256": "9c4861f780da184431fab4eab4c33bf292ce19c182bc329310cc306ea039967a",
-  "notes": "Poprawka izolacji grup: po zmianie klucza w śledzeniu zostają tylko osoby i punkty aktywnej grupy. Spóźnione pakiety i publikacje poprzedniej grupy są odrzucane, a powrót do klucza przywraca jego osoby i punkty."
+  "versionCode": 37,
+  "versionName": "3.4",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.4/Grzybobranie-v3.4.apk",
+  "sha256": "35ec12de8d9d8f043fc72a559fd0707e3e7944fd8eeec91deeecb41033838d7d",
+  "notes": "Dotknięcie dymka, pinezki, etykiety lub znacznika osoby otwiera menu z pozycją NAWIGUJ: baner ze strzałką kompasu, odległością i azymutem oraz czerwona linia do celu. W górnej belce ikony pracy w tle i zamknięcia aplikacji. Układ poziomy: belka w jednym wierszu, panel śledzenia jako karta po prawej stronie."
 }
