@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.5/Grzybobranie-v2.5.apk",
-  "sha256": "177e74e368693244a3c5f14d86f486a264dd01f0be3607548e060a79fa8aad9e",
-  "notes": "Meldunki do Konrada o każdej ingerencji innego użytkownika w punkty POI: powiadomienie systemowe i komunikat w aplikacji — kto dodał, zmienił, nadpisał albo usunął punkt."
+  "versionCode": 29,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.6/Grzybobranie-v2.6.apk",
+  "sha256": "98fec6ca92ce50d63a67965732836d492f29ab5c72441c1fbb61c12e483ed189",
+  "notes": "Decyzje Konrada o cudzych zmianach punktów POI: każda ingerencja innego użytkownika jest zapamiętywana i czeka na zatwierdzenie albo odrzucenie; odrzucenie cofa punkt do poprzedniego stanu dla całej grupy, a po decyzji dane zmiany są usuwane z pamięci."
 }
