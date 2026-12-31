@@ -1,0 +1,7 @@
+{
+  "versionCode": 23,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.0/Grzybobranie-v2.0.apk",
+  "sha256": "c53d9de0fd387ad934c8df580b75cf1a5a629cf035573c5b4f03020608d8d2b8",
+  "notes": "Pierwsza wersja z automatyczną aktualizacją z GitHub Releases. Sprawdzanie przy starcie aplikacji i przycisk „Sprawdź aktualizację” w menu Warstwy."
+}
