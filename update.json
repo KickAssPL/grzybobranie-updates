@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "3.8",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.8/Grzybobranie-v3.8.apk",
-  "sha256": "5005e1b7f7dc1513bc87d57f50b7a6916407ba68bb2d99a63854d09173a621d3",
-  "notes": "Nowa ikona dopasowania widoku na dole po prawej (przy centrowaniu i menu): widoczna tylko, gdy śledzona osoba/obiekt jest poza ekranem; kliknięcie ustawia środek i zoom obejmujący najdalej wysunięte osoby/obiekty i Twoją pozycję, drugie kliknięcie wraca do poprzedniego widoku. Ikona centrowania ukryta, gdy Twoja pozycja jest w centrum ekranu; pokazuje się po przesunięciu mapy."
+  "versionCode": 42,
+  "versionName": "3.9",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.9/Grzybobranie-v3.9.apk",
+  "sha256": "c6df37937e5a3a22d840d02568ea2f20598221b71e32e4138f8e7b8890f28f05",
+  "notes": "Numeracja nowych punktów Pkt liczona z aktywnych punktów bieżącej grupy: propozycja to numer następny po najwyższym aktywnym (usunięty najwyższy numer wraca, np. po usunięciu Pkt 05 nowy znów proponowany jako Pkt 05). Jeśli w numeracji są luki, dialog dodawania punktu informuje o brakujących numerach, np. „Pkt 03 aktualnie nie istnieje. Czy chcesz go stworzyć?”, z przyciskami wyboru brakującego numeru."
 }
