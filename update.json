@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "3.9",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.9/Grzybobranie-v3.9.apk",
-  "sha256": "c6df37937e5a3a22d840d02568ea2f20598221b71e32e4138f8e7b8890f28f05",
-  "notes": "Numeracja nowych punktów Pkt liczona z aktywnych punktów bieżącej grupy: propozycja to numer następny po najwyższym aktywnym (usunięty najwyższy numer wraca, np. po usunięciu Pkt 05 nowy znów proponowany jako Pkt 05). Jeśli w numeracji są luki, dialog dodawania punktu informuje o brakujących numerach, np. „Pkt 03 aktualnie nie istnieje. Czy chcesz go stworzyć?”, z przyciskami wyboru brakującego numeru."
+  "versionCode": 43,
+  "versionName": "4.0",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.0/Grzybobranie-v4.0.apk",
+  "sha256": "6ac017b2889e2505a55e3a852e879947e7a6d68b20aad5648fd921f253777d9a",
+  "notes": "Każdy użytkownik może zmieniać i usuwać tylko punkty POI, które osobiście założył. Przy cudzym punkcie menu pokazuje tylko NAWIGUJ i POKAŻ NA MAPIE; edycja, nadpisanie pozycji i usunięcie są dostępne wyłącznie właścicielowi, a próby zmiany cudzego punktu ze starszych wersji aplikacji są ignorowane przez pozostałe telefony."
 }

@@ -1,8 +1,8 @@
-# Grzybobranie v3.9 — instrukcja obsługi
+# Grzybobranie v4.0 — instrukcja obsługi
 
-Wersja aplikacji: **3.9** (versionCode 42) • Data instrukcji: 31 grudnia 2026 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
+Wersja aplikacji: **4.0** (versionCode 43) • Data instrukcji: 31 grudnia 2026 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
 
-![Ekran główny Grzybobrania v3.9](img/01-ekran-glowny.jpg)
+![Ekran główny Grzybobrania v4.0](img/01-ekran-glowny.jpg)
 
 ## Spis treści
 
@@ -35,13 +35,13 @@ Wersja aplikacji: **3.9** (versionCode 42) • Data instrukcji: 31 grudnia 2026 
 
 **Do czego służy aplikacja?** Grzybobranie pokazuje na mapie lasu Twoją pozycję oraz pozycje osób z Twojej zamkniętej grupy — z odległością i azymutem (kierunkiem) do każdej osoby i do wspólnych punktów, np. auta. Pozycje wymieniane są tylko w czasie sesji (Start–Stop, u większości osób startującej automatycznie) i są szyfrowane kodem grupy.
 
-Uwaga o ilustracjach: rysunki ekranów są wizualizacjami odwzorowanymi z interfejsu wersji 3.9, a nie zrzutami z konkretnego telefonu. Nazwy przycisków i komunikatów są zgodne z aplikacją, dane na rysunkach są przykładowe, a wygląd mapy może się lekko różnić zależnie od telefonu i podkładu.
+Uwaga o ilustracjach: rysunki ekranów są wizualizacjami odwzorowanymi z interfejsu wersji 4.0, a nie zrzutami z konkretnego telefonu. Nazwy przycisków i komunikatów są zgodne z aplikacją, dane na rysunkach są przykładowe, a wygląd mapy może się lekko różnić zależnie od telefonu i podkładu.
 
 ## 1. Instalacja, pierwsze uruchomienie i aktualizacje
 
 ### Instalacja
 
-- Otwórz plik **Grzybobranie-v3.9.apk** na telefonie (albo nowszy z GitHub Releases).
+- Otwórz plik **Grzybobranie-v4.0.apk** na telefonie (albo nowszy z GitHub Releases).
 
 - Jeśli Android zapyta o zgodę na instalowanie z tego źródła — zezwól. To normalne poza Sklepem Play.
 
@@ -259,7 +259,7 @@ U góry mapy pojawia się baner z dużą czerwoną strzałką obracającą się 
 
 Gdy pinezki i opisy nakładają się, białe dymki „nazwa • odległość” rozsuwają się wokół skupiska z ogonkami do pinezek i nie nakładają się na siebie ani na etykiety osób — także przy obrocie mapy. Samotny punkt ma opis pod pinezką. Dymek jest dotykalny jak pinezka.
 
-Punkty nie są prywatne i nie zapisują trasy ani eksportu GPX/KML. Nie kasuj cudzych punktów bez porozumienia.
+Punkty nie są prywatne i nie zapisują trasy ani eksportu GPX/KML. **Każdy użytkownik może zmieniać i usuwać tylko punkty POI, które osobiście założył** (v4.0): przy cudzym punkcie menu pokazuje tylko NAWIGUJ i POKAŻ NA MAPIE, a edycja, nadpisanie pozycji i usunięcie są dostępne wyłącznie właścicielowi. Próba zmiany cudzego punktu ze starszej wersji aplikacji jest ignorowana przez pozostałe telefony.
 
 ![Menu punktu AUTO](img/07-menu-punktu.jpg)
 
@@ -355,4 +355,4 @@ Załóż klucze „Rodzina” i „Znajomi”, wyślij każdy kod tylko właści
 | Dolna belka, oko, dymek/pinezka | Panel azymutów; pokaż na mapie; menu obiektu z NAWIGUJ. |
 | Krzyżyk na środku mapy | Dotknij, aby dodać punkt w tym miejscu. |
 
-Historia w skrócie: v1.7 obrót i offline, v2.0 autoupdate, v2.4 autostart, v2.5–v2.6 meldunki i decyzje POI, v2.7 klucze i dymki, v3.1 radar, v3.4 nawigacja i układ poziomy, v3.5 Technikalia, v3.8 dopasowanie widoku, v3.9 numeracja po aktywnych punktach. Grzybobranie v3.9 (versionCode 42). Mapy: OpenStreetMap, OpenTopoMap, Geoportal, Esri, Bank Danych o Lasach. Instrukcję przygotowała Doda, 31 grudnia 2026 r.
+Historia w skrócie: v1.7 obrót i offline, v2.0 autoupdate, v2.4 autostart, v2.7 klucze i dymki, v3.1 radar, v3.4 nawigacja i układ poziomy, v3.5 Technikalia, v3.8 dopasowanie widoku, v3.9 numeracja po aktywnych punktach, v4.0 zmiana/usuwanie POI tylko przez właściciela. Grzybobranie v4.0 (versionCode 43). Mapy: OpenStreetMap, OpenTopoMap, Geoportal, Esri, Bank Danych o Lasach. Instrukcję przygotowała Doda, 31 grudnia 2026 r.
