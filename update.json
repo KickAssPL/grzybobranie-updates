@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "3.7",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.7/Grzybobranie-v3.7.apk",
-  "sha256": "ab1fb60ad4d94496df1a802c96e8fbbfc95ec2fa90461c873c008400adc62fc1",
-  "notes": "W górnej belce obok kropki połączenia i nazwy klucza jest teraz dokładność GPS (np. „GPS ±5 m”), aktualizowana na żywo; bez fixa „GPS —”. Belka jednowierszowa w pionie i poziomie, nazwa klucza może się skracać, dokładność zawsze widoczna."
+  "versionCode": 41,
+  "versionName": "3.8",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.8/Grzybobranie-v3.8.apk",
+  "sha256": "5005e1b7f7dc1513bc87d57f50b7a6916407ba68bb2d99a63854d09173a621d3",
+  "notes": "Nowa ikona dopasowania widoku na dole po prawej (przy centrowaniu i menu): widoczna tylko, gdy śledzona osoba/obiekt jest poza ekranem; kliknięcie ustawia środek i zoom obejmujący najdalej wysunięte osoby/obiekty i Twoją pozycję, drugie kliknięcie wraca do poprzedniego widoku. Ikona centrowania ukryta, gdy Twoja pozycja jest w centrum ekranu; pokazuje się po przesunięciu mapy."
 }
