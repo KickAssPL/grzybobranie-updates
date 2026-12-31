@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.1/Grzybobranie-v2.1.apk",
-  "sha256": "02588462d492fbd7a431809a1d9d9027b66963a56764dcd0d1d5ac0849bd65c2",
-  "notes": "Marker punktu na mapie jako czerwona pinezka jak w Mapach Google: biały środek, czubek w miejscu punktu, etykieta nazwy pod pinezką."
+  "versionCode": 25,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.2/Grzybobranie-v2.2.apk",
+  "sha256": "fdb9963f473c0e753684f792cac95ad521667a8a7242f13a47d8b33f78f06683",
+  "notes": "Poprawka wykrywania aktualizacji: omijanie cache przy sprawdzaniu wersji, automatyczne sprawdzanie co godzinę. Zawiera pinezkę punktu z v2.1."
 }
