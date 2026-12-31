@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "2.8",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.8/Grzybobranie-v2.8.apk",
-  "sha256": "39cb2a06f8c733dce4030b65529e945bcc8b9a5454905d56a0093696978a055a",
-  "notes": "Poprawka dymków opisu punktów POI: gwarantowane rozdzielenie dymków przy nakładających się punktach — opisy nie najeżdżają już na siebie ani na pinezki."
+  "versionCode": 32,
+  "versionName": "2.9",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.9/Grzybobranie-v2.9.apk",
+  "sha256": "f3065febabdf2cc66749d16483e19ef8f6c454187ef5f50c36cfb3f9d3514866",
+  "notes": "Poprawka usuwania punktów POI: usunięcie punktu przez dowolnego użytkownika kasuje go u wszystkich członków grupy, także po okresie offline. Usunięty punkt nie wraca po ponownym połączeniu innego telefonu ani po restarcie aplikacji."
 }
