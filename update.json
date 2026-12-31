@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "3.1",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.1/Grzybobranie-v3.1.apk",
-  "sha256": "bb4da86208d9d9a4bfbea8fa66f0d9ec64f716f55d8ab4d873227e8858150d40",
-  "notes": "Ikona radaru w menu: wymuszenie odczytu bieżącej lokalizacji wszystkich użytkowników grupy. Telefony z v3.1+ odpowiadają świeżym fixem GPS od razu, niezależnie od progów wysyłki; wyłączone „Wysyłaj moją pozycję” nadal chroni prywatność. Żądanie co najwyżej raz na 10 s."
+  "versionCode": 35,
+  "versionName": "3.2",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.2/Grzybobranie-v3.2.apk",
+  "sha256": "7a07af0a72dcd99b7409c3cecbbddaadd5879da255422a5e1374b2c21cb8afc3",
+  "notes": "Poprawka sprawdzania aktualizacji: informacje o nowej wersji pobierane z dwóch niezależnych źródeł GitHuba, więc cache serwera nie ukryje już nowej wersji. Ręczne sprawdzenie pokazuje też wersję serwera."
 }
