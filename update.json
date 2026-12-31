@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "3.5",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.5/Grzybobranie-v3.5.apk",
-  "sha256": "2c935936338aeaf1b94916113d8d8bbf9a160ee0767d2a9e5341817f88db9d44",
-  "notes": "Porządki w interfejsie: górna belka jednowierszowa i niższa — tylko kropka połączenia i nazwa aktywnego klucza, mniejsze ikony Start/Stop, pracy w tle i zamknięcia. Wersja aplikacji, status brokerów i GPS w nowym dialogu Technikalia (zębatka w menu). Menu: grupa mapowa, separator, Technikalia; dialog Warstwy czysto mapowy, Technikalia w sekcjach Informacje / Grupa i klucze / Aplikacja."
+  "versionCode": 39,
+  "versionName": "3.6",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.6/Grzybobranie-v3.6.apk",
+  "sha256": "d139cff4cd5c5d20758ed695698013cd68ef0895b07b88dfd1d8a825de21316e",
+  "notes": "W układzie poziomym pasek śledzonych osób i obiektów jest zminimalizowany na dole ekranu jak w pionie (jeden wiersz „Śledzę N …”), rozwija się po kliknięciu i zwija ponownym kliknięciem; rozwinięta lista ma ograniczoną wysokość i jest przewijana. W Technikaliach przy każdym kluczu grupy oraz przy aktywnym kodzie jest opcja „Wyślij”, która wywołuje systemowy wybór aplikacji do wysłania konkretnego kodu dostępu."
 }
