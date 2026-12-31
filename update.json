@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "3.6",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.6/Grzybobranie-v3.6.apk",
-  "sha256": "d139cff4cd5c5d20758ed695698013cd68ef0895b07b88dfd1d8a825de21316e",
-  "notes": "W układzie poziomym pasek śledzonych osób i obiektów jest zminimalizowany na dole ekranu jak w pionie (jeden wiersz „Śledzę N …”), rozwija się po kliknięciu i zwija ponownym kliknięciem; rozwinięta lista ma ograniczoną wysokość i jest przewijana. W Technikaliach przy każdym kluczu grupy oraz przy aktywnym kodzie jest opcja „Wyślij”, która wywołuje systemowy wybór aplikacji do wysłania konkretnego kodu dostępu."
+  "versionCode": 40,
+  "versionName": "3.7",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v3.7/Grzybobranie-v3.7.apk",
+  "sha256": "ab1fb60ad4d94496df1a802c96e8fbbfc95ec2fa90461c873c008400adc62fc1",
+  "notes": "W górnej belce obok kropki połączenia i nazwy klucza jest teraz dokładność GPS (np. „GPS ±5 m”), aktualizowana na żywo; bez fixa „GPS —”. Belka jednowierszowa w pionie i poziomie, nazwa klucza może się skracać, dokładność zawsze widoczna."
 }
