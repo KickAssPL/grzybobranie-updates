@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "2.4",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.4/Grzybobranie-v2.4.apk",
-  "sha256": "090300adc28442c8bf1f2b0cae07f0c24ab25efadc07988fbe83013dba989f4d",
-  "notes": "Autostart sesji dla wszystkich oprócz Konrada. Górna belka zawsze w jednej linijce. Przycisk centrowania obok menu i automatyczny powrót na moją lokalizację po 30 s. Ikona punktów: biała pinezka jak w Mapach Google."
+  "versionCode": 28,
+  "versionName": "2.5",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v2.5/Grzybobranie-v2.5.apk",
+  "sha256": "177e74e368693244a3c5f14d86f486a264dd01f0be3607548e060a79fa8aad9e",
+  "notes": "Meldunki do Konrada o każdej ingerencji innego użytkownika w punkty POI: powiadomienie systemowe i komunikat w aplikacji — kto dodał, zmienił, nadpisał albo usunął punkt."
 }
