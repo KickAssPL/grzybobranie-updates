@@ -24,15 +24,14 @@ Wersja aplikacji: **3.9** (versionCode 42) • Data instrukcji: 31 grudnia 2026 
 
 **9.** Menu punktu, nawigacja i dymki
 
-**10.** Meldunki i decyzje o zmianach POI
 
-**11.** Mapa offline i praca bez zasięgu
+**10.** Mapa offline i praca bez zasięgu
 
-**12.** Układ poziomy i scenariusze
+**11.** Układ poziomy i scenariusze
 
-**13.** Typowe problemy i FAQ
+**12.** Typowe problemy i FAQ
 
-**14.** Bezpieczeństwo, glosariusz i ściąga
+**13.** Bezpieczeństwo, glosariusz i ściąga
 
 **Do czego służy aplikacja?** Grzybobranie pokazuje na mapie lasu Twoją pozycję oraz pozycje osób z Twojej zamkniętej grupy — z odległością i azymutem (kierunkiem) do każdej osoby i do wspólnych punktów, np. auta. Pozycje wymieniane są tylko w czasie sesji (Start–Stop, u większości osób startującej automatycznie) i są szyfrowane kodem grupy.
 
@@ -160,7 +159,7 @@ Jednej aplikacji używasz w różnych grupach — każda ma własny **nazwany kl
 
 - Zaznaczenie klucza czyni go **aktywnym** — przełączenie przełącza grupę i reconnectuje sesję. Nazwa aktywnego klucza widać w górnej belce.
 
-- **Izolacja:** punkty, osoby i decyzje są zapisywane osobno per klucz. Zmiana klucza nie przenosi punktów ani osób do nowej grupy; powrót do klucza przywraca jego dane.
+- **Izolacja:** punkty i osoby są zapisywane osobno per klucz. Zmiana klucza nie przenosi punktów ani osób do nowej grupy; powrót do klucza przywraca jego dane.
 
 ### Kod grupy
 
@@ -260,7 +259,7 @@ U góry mapy pojawia się baner z dużą czerwoną strzałką obracającą się 
 
 Gdy pinezki i opisy nakładają się, białe dymki „nazwa • odległość” rozsuwają się wokół skupiska z ogonkami do pinezek i nie nakładają się na siebie ani na etykiety osób — także przy obrocie mapy. Samotny punkt ma opis pod pinezką. Dymek jest dotykalny jak pinezka.
 
-Punkty nie są prywatne i nie zapisują trasy ani eksportu GPX/KML. Nie kasuj cudzych punktów bez porozumienia — u Konrada każda cudza zmiana wymaga jego decyzji (następny rozdział).
+Punkty nie są prywatne i nie zapisują trasy ani eksportu GPX/KML. Nie kasuj cudzych punktów bez porozumienia.
 
 ![Menu punktu AUTO](img/07-menu-punktu.jpg)
 
@@ -270,29 +269,8 @@ Punkty nie są prywatne i nie zapisują trasy ani eksportu GPX/KML. Nie kasuj cu
 
 *Rys. 11. Nawigacja do AUTO: strzałka, odległość i azymut na banerze.*
 
-## 10. Meldunki i decyzje o zmianach POI
 
-Każda ingerencja innego użytkownika w punkty — dodanie, zmiana nazwy lub ikony, nadpisanie pozycji, usunięcie — jest **meldowana tylko użytkownikowi o nazwie „Konrad”**: powiadomieniem systemowym (kanał „Punkty POI”) i komunikatem w aplikacji, np. „Agnieszka: dodano punkt Pkt 04”. Inni użytkownicy meldunków nie dostają, a własne zmiany Konrada nie są meldowane.
-
-### Decyzja ostateczna
-
-- Zmiana jest zapamiętywana jako oczekująca decyzja — przeżywa restart aplikacji i telefonu.
-
-- Dialog **„Zmiany punktów POI — decyzja”** pokazuje listę (kto, co, nazwa, czas) przy odbiorze zmiany i przy każdym otwarciu aplikacji, dopóki są oczekujące decyzje. Powiadomienie prowadzi prosto do niego.
-
-- **ZATWIERDŹ** — zmiana zostaje na stałe, zapis decyzji znika.
-
-- **ODRZUĆ** — poprzedni stan wraca lokalnie i jest rozgłaszany grupie jako cofnięcie; inni widzieli zmianę do momentu odrzucenia.
-
-- Przy kilku zmianach: **Zatwierdź wszystkie / Odrzuć wszystkie**; **Później** zostawia decyzje na później. Bez historii decyzji.
-
-Rozpoznawanie Konrada działa po nazwie użytkownika „Konrad” (bez względu na wielkość liter) — dlatego każdy telefon powinien mieć własną, prawdziwą nazwę. Pełna atrybucja autora działa, gdy autor ma v2.5 lub nowszą; wszyscy w grupie powinni mieć aktualną wersję.
-
-![Dialog decyzji o zmianach POI](img/12-decyzja-poi.jpg)
-
-*Rys. 12. Decyzje Konrada o cudzych zmianach POI: zatwierdź albo odrzuć, pojedynczo lub wszystkie.*
-
-## 11. Mapa offline i praca bez zasięgu
+## 10. Mapa offline i praca bez zasięgu
 
 ### Pobieranie fragmentu mapy
 
@@ -314,13 +292,13 @@ Przed wyjazdem pobierz fragment lasu na Wi-Fi dla podkładu i warstw, których u
 
 ![Ramka pobierania mapy offline](img/10-offline.jpg)
 
-*Rys. 13. Zaznaczanie fragmentu offline: czerwona ramka z uchwytami i kompaktowy panel zoomów, szacunku i postępu.*
+*Rys. 12. Zaznaczanie fragmentu offline: czerwona ramka z uchwytami i kompaktowy panel zoomów, szacunku i postępu.*
 
-## 12. Układ poziomy i scenariusze
+## 11. Układ poziomy i scenariusze
 
 ![Układ poziomy aplikacji](img/14-uklad-poziomy.jpg)
 
-*Rys. 14. Układ poziomy: belka w jednym wierszu, pasek „Śledzę…” na dole jak w pionie, przyciski dopasowania, celownika i menu na dole po prawej, baner nawigacji w lewym górnym rogu mapy.*
+*Rys. 13. Układ poziomy: belka w jednym wierszu, pasek „Śledzę…” na dole jak w pionie, przyciski dopasowania, celownika i menu na dole po prawej, baner nawigacji w lewym górnym rogu mapy.*
 
 Po obróceniu telefonu belka zostaje jednowierszowa (kropka, klucz, GPS), panel śledzenia jest na dole i zwija się do jednego wiersza do czasu wywołania, a rozwinięta lista ma ograniczoną wysokość i przewija się. Środek mapy zostaje wolny.
 
@@ -336,7 +314,7 @@ Po obróceniu telefonu belka zostaje jednowierszowa (kropka, klucz, GPS), panel 
 
 Załóż klucze „Rodzina” i „Znajomi”, wyślij każdy kod tylko właściwym osobom przyciskiem **Wyślij**. Przełączenie aktywnego klucza przełącza osoby i punkty — nic nie migruje między grupami.
 
-## 13. Typowe problemy i FAQ
+## 12. Typowe problemy i FAQ
 
 | Objaw | Co sprawdzić |
 |---|---|
@@ -348,12 +326,12 @@ Załóż klucze „Rodzina” i „Znajomi”, wyślij każdy kod tylko właści
 | Radar nie działa | Najpierw Start; limit raz na 10 s; osoba „tylko odbiór” nie odpowiada; telefony starsze niż v3.1 ignorują żądanie. |
 | Mapa pusta offline | Fragment nie był pobrany ani obejrzany. Pobierz go w Warstwach (limit 3000 kafelków — zmniejsz ramkę lub zoom). |
 | Aktualizacja się nie pokazuje | Automatyczna maks. raz na 24 h i cicha; po „Później” 7 dni ciszy. Sprawdź ręcznie w Technikaliach. |
-| Usunięty punkt wraca | Ktoś w grupie ma starą wersję albo był offline. Zaktualizujcie wszystkie telefony; usunięcie stosuje się od razu, a Konrad może je odrzucić w decyzjach POI. |
+| Usunięty punkt wraca | Ktoś w grupie ma starą wersję albo był offline. Zaktualizujcie wszystkie telefony. |
 | Strzałka nie zgadza się z kierunkiem | Kalibracja kompasu: ósemki telefonem, poziomo, z dala od metalu i magnesów w etui. |
 
 **Czy aplikacja działa bez internetu?** Mapa z cache, GPS, azymuty i punkty tak; wymiana pozycji nie. **Czy punkty są prywatne?** Nie — widzi je aktywna grupa. **Czy trasa się zapisuje?** Nie, aplikacja nie zapisuje śladu ani nie eksportuje GPX/KML.
 
-## 14. Bezpieczeństwo, glosariusz i ściąga
+## 13. Bezpieczeństwo, glosariusz i ściąga
 
 - **Kod = hasło.** Wysyłaj go tylko swojej grupie; po wycieku wygeneruj nowy klucz i przekaż go wszystkim.
 
