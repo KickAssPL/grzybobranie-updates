@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "4.0",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.0/Grzybobranie-v4.0.apk",
-  "sha256": "6ac017b2889e2505a55e3a852e879947e7a6d68b20aad5648fd921f253777d9a",
-  "notes": "Każdy użytkownik może zmieniać i usuwać tylko punkty POI, które osobiście założył. Przy cudzym punkcie menu pokazuje tylko NAWIGUJ i POKAŻ NA MAPIE; edycja, nadpisanie pozycji i usunięcie są dostępne wyłącznie właścicielowi, a próby zmiany cudzego punktu ze starszych wersji aplikacji są ignorowane przez pozostałe telefony."
+  "versionCode": 44,
+  "versionName": "4.1",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.1/Grzybobranie-v4.1.apk",
+  "sha256": "1c8cc9ea5d6dd0c4f7abab511cddf7ad336fa4df373b409747b0ff0e4a0d7057",
+  "notes": "Opisy osób i punktów POI poza ekranem są teraz w całości widoczne przy krawędziach mapy, także na tablecie i bez własnej pozycji GPS. Oczko w dolnej belce pokazuje albo ukrywa osobę lub POI na mapie (tylko na Twoim telefonie), a belka dopisuje liczbę ukrytych, np. Śledzę 2 obiekty (1 ukryta)."
 }

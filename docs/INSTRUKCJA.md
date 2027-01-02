@@ -1,8 +1,8 @@
-# Grzybobranie v4.0 — instrukcja obsługi
+# Grzybobranie v4.1 — instrukcja obsługi
 
-Wersja aplikacji: **4.0** (versionCode 43) • Data instrukcji: 31 grudnia 2026 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
+Wersja aplikacji: **4.1** (versionCode 44) • Data instrukcji: 2 stycznia 2027 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
 
-![Ekran główny Grzybobrania v4.0](img/01-ekran-glowny.jpg)
+![Ekran główny Grzybobrania v4.1](img/01-ekran-glowny.jpg)
 
 ## Spis treści
 
@@ -35,7 +35,7 @@ Wersja aplikacji: **4.0** (versionCode 43) • Data instrukcji: 31 grudnia 2026 
 
 **Do czego służy aplikacja?** Grzybobranie pokazuje na mapie lasu Twoją pozycję oraz pozycje osób z Twojej zamkniętej grupy — z odległością i azymutem (kierunkiem) do każdej osoby i do wspólnych punktów, np. auta. Pozycje wymieniane są tylko w czasie sesji (Start–Stop, u większości osób startującej automatycznie) i są szyfrowane kodem grupy.
 
-Uwaga o ilustracjach: rysunki ekranów są wizualizacjami odwzorowanymi z interfejsu wersji 4.0, a nie zrzutami z konkretnego telefonu. Nazwy przycisków i komunikatów są zgodne z aplikacją, dane na rysunkach są przykładowe, a wygląd mapy może się lekko różnić zależnie od telefonu i podkładu.
+Uwaga o ilustracjach: rysunki ekranów są wizualizacjami odwzorowanymi z interfejsu wersji 4.1, a nie zrzutami z konkretnego telefonu. Nazwy przycisków i komunikatów są zgodne z aplikacją, dane na rysunkach są przykładowe, a wygląd mapy może się lekko różnić zależnie od telefonu i podkładu.
 
 ## 1. Instalacja, pierwsze uruchomienie i aktualizacje
 
@@ -81,7 +81,7 @@ Od v2.0 aplikacja aktualizuje się z GitHub Releases (repozytorium KickAssPL/grz
 
 - **Czerwona pinezka** — punkt POI, czubek dokładnie w miejscu punktu, nazwa pod pinezką albo w białym **dymku** „nazwa • odległość”, gdy punkty się nakładają. Dotknięcie pinezki, dymka, etykiety osoby albo wskaźnika krawędzi otwiera menu tego obiektu.
 
-- Obiekt **poza ekranem** dostaje strzałkę przy krawędzi mapy, między górną a dolną belką.
+- Obiekt **poza ekranem** dostaje strzałkę przy krawędzi mapy, między górną a dolną belką, z etykietą „nazwa • odległość” w całości widoczną na ekranie (też na tablecie i bez własnej pozycji GPS — wtedy sama nazwa).
 
 - Na dole: podziałka skali i źródła map.
 
@@ -207,7 +207,7 @@ Ostatnie pozycje zapisują się per klucz grupy — po przełączeniu klucza wid
 
 ### Panel azymutów
 
-Dolna belka: **„Śledzę 1 osobę / 2 osoby / 5 osób”**, z punktami **„Śledzę N obiektów”**. Dotknięcie rozwija listę (najpierw punkty, potem osoby), ponowne zwija. Każdy wiersz: **strzałka kierunku** względem telefonu (obracaj się, aż będzie w górę, i idź przed siebie; bez kompasu względem północy), nazwa, odległość, azymut z kierunkiem świata, wiek i dokładność pozycji, „od: nazwa autora” przy cudzym punkcie oraz przycisk **oka** pokazujący obiekt na mapie.
+Dolna belka: **„Śledzę 1 osobę / 2 osoby / 5 osób”**, z punktami **„Śledzę N obiektów”**. Dotknięcie rozwija listę (najpierw punkty, potem osoby), ponowne zwija. Każdy wiersz: **strzałka kierunku** względem telefonu (obracaj się, aż będzie w górę, i idź przed siebie; bez kompasu względem północy), nazwa, odległość, azymut z kierunkiem świata, wiek i dokładność pozycji, „od: nazwa autora” przy cudzym punkcie oraz przycisk **oka**, który pokazuje albo ukrywa obiekt na mapie (ukryty wiersz jest przyciemniony, oko przekreślone; ukrycie działa tylko na Twoim telefonie). Gdy coś jest ukryte, belka dopisuje np. **„Śledzę 2 obiekty (1 ukryta)”**. Przejście mapy do obiektu jest w jego menu pod **POKAŻ NA MAPIE** (klik opisu wiersza) i przy okazji odkrywa ukryty obiekt.
 
 ![Rozwinięty panel Śledzę](img/05-panel-sledze.jpg)
 
