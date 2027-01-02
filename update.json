@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "4.7",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.7/Grzybobranie-v4.7.apk",
-  "sha256": "a5ad36fb3486460458120eeea03e4834b3dd5208c0cfb16537587887e7fc4705",
-  "notes": "Optymalizacja działania."
+  "versionCode": 51,
+  "versionName": "4.8",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.8/Grzybobranie-v4.8.apk",
+  "sha256": "43137d4c8208f7ccf103ee3ac00e019ee0be2197ab43092069ed9ca4c5221bf6",
+  "notes": "Usprawnienia nawigacji."
 }
