@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "4.9",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.9/Grzybobranie-v4.9.apk",
-  "sha256": "b87850ec9d5030266fa52b9a240262a97718440c835a6221e2d2da703fdb8e79",
-  "notes": "Usprawnienia mapy."
+  "versionCode": 53,
+  "versionName": "5.0",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v5.0/Grzybobranie-v5.0.apk",
+  "sha256": "68d81c4b056e391b2beafa3ae1e13b336e9e5330c40cab3f4ba64aa1251133b5",
+  "notes": "Optymalizacja."
 }
