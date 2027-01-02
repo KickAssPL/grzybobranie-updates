@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "4.2",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.2/Grzybobranie-v4.2.apk",
-  "sha256": "c4bdaa1f4e091d8b3ec620a463c3f3bba9a928d02ee7c5d3d3463e760a42cf92",
-  "notes": "Po lewej stronie oczka w dolnej belce jest teraz ikona dymka: pokazuje albo ukrywa dymek opisu osoby lub POI na mapie (tylko na Twoim telefonie). Po ukryciu opisu zostaje sama ikona — znacznik osoby albo pinezka."
+  "versionCode": 46,
+  "versionName": "4.3",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.3/Grzybobranie-v4.3.apk",
+  "sha256": "5fb656943c09152b25a1231702bdd168a150a714f116387932805733419cbc59",
+  "notes": "Gdy belka jest rozwinięta, w jej górnym wierszu są ikony dymka i oczka dla wszystkich osób i obiektów naraz: pokaż/ukryj opisy oraz pokaż/ukryj osoby/obiekty. Gdy wszystkie są pokazane, klik ukrywa wszystkie; gdy cokolwiek jest ukryte, klik pokazuje wszystkie."
 }

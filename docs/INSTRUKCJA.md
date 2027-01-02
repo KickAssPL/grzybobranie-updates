@@ -1,8 +1,8 @@
-# Grzybobranie v4.2 — instrukcja obsługi
+# Grzybobranie v4.3 — instrukcja obsługi
 
-Wersja aplikacji: **4.2** (versionCode 45) • Data instrukcji: 2 stycznia 2027 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
+Wersja aplikacji: **4.3** (versionCode 46) • Data instrukcji: 2 stycznia 2027 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
 
-![Ekran główny Grzybobrania v4.2](img/01-ekran-glowny.jpg)
+![Ekran główny Grzybobrania v4.3](img/01-ekran-glowny.jpg)
 
 ## Spis treści
 
@@ -35,7 +35,7 @@ Wersja aplikacji: **4.2** (versionCode 45) • Data instrukcji: 2 stycznia 2027 
 
 **Do czego służy aplikacja?** Grzybobranie pokazuje na mapie lasu Twoją pozycję oraz pozycje osób z Twojej zamkniętej grupy — z odległością i azymutem (kierunkiem) do każdej osoby i do wspólnych punktów, np. auta. Pozycje wymieniane są tylko w czasie sesji (Start–Stop, u większości osób startującej automatycznie) i są szyfrowane kodem grupy.
 
-Uwaga o ilustracjach: rysunki ekranów są wizualizacjami odwzorowanymi z interfejsu wersji 4.2, a nie zrzutami z konkretnego telefonu. Nazwy przycisków i komunikatów są zgodne z aplikacją, dane na rysunkach są przykładowe, a wygląd mapy może się lekko różnić zależnie od telefonu i podkładu.
+Uwaga o ilustracjach: rysunki ekranów są wizualizacjami odwzorowanymi z interfejsu wersji 4.3, a nie zrzutami z konkretnego telefonu. Nazwy przycisków i komunikatów są zgodne z aplikacją, dane na rysunkach są przykładowe, a wygląd mapy może się lekko różnić zależnie od telefonu i podkładu.
 
 ## 1. Instalacja, pierwsze uruchomienie i aktualizacje
 
@@ -207,7 +207,7 @@ Ostatnie pozycje zapisują się per klucz grupy — po przełączeniu klucza wid
 
 ### Panel azymutów
 
-Dolna belka: **„Śledzę 1 osobę / 2 osoby / 5 osób”**, z punktami **„Śledzę N obiektów”**. Dotknięcie rozwija listę (najpierw punkty, potem osoby), ponowne zwija. Każdy wiersz: **strzałka kierunku** względem telefonu (obracaj się, aż będzie w górę, i idź przed siebie; bez kompasu względem północy), nazwa, odległość, azymut z kierunkiem świata, wiek i dokładność pozycji, „od: nazwa autora” przy cudzym punkcie przycisk **dymka** (po lewej stronie oka), który pokazuje albo ukrywa dymek/etykietę opisu obiektu na mapie — po ukryciu zostaje sama ikona (znacznik osoby albo pinezka, bez opisu, wskaźnika krawędzi i linii azymutu; wiersz dopisuje „dymek ukryty”), oraz przycisk **oka**, który pokazuje albo ukrywa obiekt na mapie (ukryty wiersz jest przyciemniony, oko przekreślone; ukrycie działa tylko na Twoim telefonie). Gdy coś jest ukryte, belka dopisuje np. **„Śledzę 2 obiekty (1 ukryta)”**. Przejście mapy do obiektu jest w jego menu pod **POKAŻ NA MAPIE** (klik opisu wiersza) i przy okazji odkrywa ukryty obiekt.
+Dolna belka: **„Śledzę 1 osobę / 2 osoby / 5 osób”**, z punktami **„Śledzę N obiektów”**. Dotknięcie rozwija listę (najpierw punkty, potem osoby), ponowne zwija. Każdy wiersz: **strzałka kierunku** względem telefonu (obracaj się, aż będzie w górę, i idź przed siebie; bez kompasu względem północy), nazwa, odległość, azymut z kierunkiem świata, wiek i dokładność pozycji, „od: nazwa autora” przy cudzym punkcie przycisk **dymka** (po lewej stronie oka), który pokazuje albo ukrywa dymek/etykietę opisu obiektu na mapie — po ukryciu zostaje sama ikona (znacznik osoby albo pinezka, bez opisu, wskaźnika krawędzi i linii azymutu; wiersz dopisuje „dymek ukryty”), oraz przycisk **oka**, który pokazuje albo ukrywa obiekt na mapie (ukryty wiersz jest przyciemniony, oko przekreślone; ukrycie działa tylko na Twoim telefonie). Gdy coś jest ukryte, belka dopisuje np. **„Śledzę 2 obiekty (1 ukryta)”**. W górnym wierszu rozwiniętej belki są też zbiorcze ikony **dymka** i **oka** dla wszystkich osób/obiektów naraz: gdy wszystkie są pokazane, klik ukrywa wszystkie, a gdy cokolwiek jest ukryte, klik pokazuje wszystkie. Przejście mapy do obiektu jest w jego menu pod **POKAŻ NA MAPIE** (klik opisu wiersza) i przy okazji odkrywa ukryty obiekt.
 
 ![Rozwinięty panel Śledzę](img/05-panel-sledze.jpg)
 
@@ -355,4 +355,4 @@ Załóż klucze „Rodzina” i „Znajomi”, wyślij każdy kod tylko właści
 | Dolna belka, oko, dymek/pinezka | Panel azymutów; pokaż na mapie; menu obiektu z NAWIGUJ. |
 | Krzyżyk na środku mapy | Dotknij, aby dodać punkt w tym miejscu. |
 
-Historia w skrócie: v1.7 obrót i offline, v2.0 autoupdate, v2.4 autostart, v2.7 klucze i dymki, v3.1 radar, v3.4 nawigacja i układ poziomy, v3.5 Technikalia, v3.8 dopasowanie widoku, v3.9 numeracja po aktywnych punktach, v4.0 zmiana/usuwanie POI tylko przez właściciela, v4.1 opisy na krawędziach i oczko pokaż/ukryj, v4.2 ikona dymka pokaż/ukryj opis. Grzybobranie v4.2 (versionCode 45). Mapy: OpenStreetMap, OpenTopoMap, Geoportal, Esri, Bank Danych o Lasach. Instrukcję przygotowała Doda, 31 grudnia 2026 r.
+Historia w skrócie: v1.7 obrót i offline, v2.0 autoupdate, v2.4 autostart, v2.7 klucze i dymki, v3.1 radar, v3.4 nawigacja i układ poziomy, v3.5 Technikalia, v3.8 dopasowanie widoku, v3.9 numeracja po aktywnych punktach, v4.0 zmiana/usuwanie POI tylko przez właściciela, v4.1 opisy na krawędziach i oczko pokaż/ukryj, v4.2 ikona dymka pokaż/ukryj opis, v4.3 zbiorczy dymek i oczko w górnym wierszu belki. Grzybobranie v4.3 (versionCode 46). Mapy: OpenStreetMap, OpenTopoMap, Geoportal, Esri, Bank Danych o Lasach. Instrukcję przygotowała Doda, 31 grudnia 2026 r.
