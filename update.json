@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "5.0",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v5.0/Grzybobranie-v5.0.apk",
-  "sha256": "68d81c4b056e391b2beafa3ae1e13b336e9e5330c40cab3f4ba64aa1251133b5",
+  "versionCode": 54,
+  "versionName": "5.1",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v5.1/Grzybobranie-v5.1.apk",
+  "sha256": "6f83d7a06b9e74133607409c49f9492c683ada2c3cd323ca661c7166077f99d6",
   "notes": "Optymalizacja."
 }
