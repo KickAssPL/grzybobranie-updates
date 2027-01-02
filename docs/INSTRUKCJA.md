@@ -1,6 +1,6 @@
-# Grzybobranie v4.4 — instrukcja obsługi
+# Grzybobranie v4.5 — instrukcja obsługi
 
-Wersja aplikacji: **4.4** (versionCode 47) • Data instrukcji: 2 stycznia 2027 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
+Wersja aplikacji: **4.5** (versionCode 48) • Data instrukcji: 2 stycznia 2027 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
 
 ![Ekran główny Grzybobrania v4.4](img/01-ekran-glowny.jpg)
 
@@ -207,7 +207,7 @@ Ostatnie pozycje zapisują się per klucz grupy — po przełączeniu klucza wid
 
 ### Panel azymutów
 
-Dolna belka: **„Śledzę 1 osobę / 2 osoby / 5 osób”**, z punktami **„Śledzę N obiektów”**. Dotknięcie rozwija listę (najpierw punkty, potem osoby), ponowne zwija. Każdy wiersz: **strzałka kierunku** względem telefonu (obracaj się, aż będzie w górę, i idź przed siebie; bez kompasu względem północy), nazwa, odległość, azymut z kierunkiem świata, wiek i dokładność pozycji, „od: nazwa autora” przy cudzym punkcie przycisk **dymka** (po lewej stronie oka), który pokazuje albo ukrywa dymek/etykietę opisu obiektu na mapie — po ukryciu zostaje sama ikona (znacznik osoby albo ikona punktu, bez opisu, wskaźnika krawędzi i linii azymutu; wiersz dopisuje „dymek ukryty”), oraz przycisk **oka**, który pokazuje albo ukrywa obiekt na mapie (ukryty wiersz jest przyciemniony, oko przekreślone; ukrycie działa tylko na Twoim telefonie). Gdy coś jest ukryte, belka dopisuje np. **„Śledzę 2 obiekty (1 ukryta)”**. W górnym wierszu rozwiniętej belki są też zbiorcze ikony **dymka** i **oka** dla wszystkich osób/obiektów naraz: gdy wszystkie są pokazane, klik ukrywa wszystkie, a gdy cokolwiek jest ukryte, klik pokazuje wszystkie. Przejście mapy do obiektu jest w jego menu pod **POKAŻ NA MAPIE** (klik opisu wiersza) i przy okazji odkrywa ukryty obiekt.
+Dolna belka: **„Śledzę 1 osobę / 2 osoby / 5 osób”**, z punktami **„Śledzę N obiektów”**. Dotknięcie rozwija listę, ponowne zwija; rozwiniętą listę zamyka też kliknięcie w mapę poza belką. Lista ma maks. 2/5 ekranu i dalej się przewija, a środek mapy podnosi się nad belkę. Kolejność: **AUTO/przypięte → osoby** (aktywne alfabetycznie, potem nieaktywne) **→ pozostałe POI** (Pkt wg numeracji, potem nazwy własne alfabetycznie); ukryte oczkiem zostają na miejscu, przyciemnione. Swoje auto przypinasz w jego menu (**PRZYPNIJ NA GÓRZE LISTY**) — przy kilku autach w grupie każdy przypina swoje, przypięcie działa tylko na Twoim telefonie; własne AUTO samo jest na górze. Wszystkie auta mogą nazywać się AUTO — w dymku auta właściciel jest w linii pod nazwą. Każdy wiersz: **strzałka kierunku** względem telefonu (obracaj się, aż będzie w górę, i idź przed siebie; bez kompasu względem północy), nazwa, odległość, azymut z kierunkiem świata, wiek i dokładność pozycji, „od: nazwa autora” przy cudzym punkcie przycisk **dymka** (po lewej stronie oka), który pokazuje albo ukrywa dymek/etykietę opisu obiektu na mapie — po ukryciu zostaje sama ikona (znacznik osoby albo ikona punktu, bez opisu, wskaźnika krawędzi i linii azymutu; wiersz dopisuje „dymek ukryty”), oraz przycisk **oka**, który pokazuje albo ukrywa obiekt na mapie (ukryty wiersz jest przyciemniony, oko przekreślone; ukrycie działa tylko na Twoim telefonie). Gdy coś jest ukryte, belka dopisuje np. **„Śledzę 2 obiekty (1 ukryta)”**. W górnym wierszu rozwiniętej belki są też zbiorcze ikony **dymka** i **oka** dla wszystkich osób/obiektów naraz: gdy wszystkie są pokazane, klik ukrywa wszystkie, a gdy cokolwiek jest ukryte, klik pokazuje wszystkie. Przejście mapy do obiektu jest w jego menu pod **POKAŻ NA MAPIE** (klik opisu wiersza) i przy okazji odkrywa ukryty obiekt.
 
 ![Rozwinięty panel Śledzę](img/05-panel-sledze.jpg)
 
@@ -223,7 +223,7 @@ Punkty oznaczają miejsca: auto, grzybowe miejsce, obóz, wodę. **Są wspólne 
 
 - **Dodaj punkt bieżącą pozycją** — pierwszy punkt proponuje **AUTO** z ikoną auta, kolejne **Pkt 01, Pkt 02…** Nazwę zmienisz, ikonę wybierzesz z zestawu: auto, grzyb, celownik, parking, dom, namiot, drzewo, gwiazdka, ogień, kropla. Przycisk **Ikony militarne** otwiera dodatkowe menu z podglądem 24 symboli militarnych (przyjaciel, przeciwnik, piechota, pancerne, artyleria, rozpoznanie, medyczne, dowództwo itd.) — klik wybiera symbol, a jego podgląd i nazwa pokazują się obok przycisku. Wybrana ikona jest widoczna na mapie w miejscu punktu i synchronizuje się z grupą jak pozostałe.
 
-- Komunikat pokaże dokładność, np. „Dodano punkt AUTO ±5 m”. Bez fixa GPS zobaczysz „Brak pozycji GPS — poczekaj na fix…”.
+- Komunikat pokaże dokładność, np. „Dodano punkt AUTO ±5 m”. Nazwa punktu, która już istnieje, jest odrzucana komunikatem „Nazwa istnieje. Wybierz inną.” — poza punktem AUTO, który może występować wielokrotnie. Tak samo nazwa użytkownika istniejąca już w grupie. Bez fixa GPS zobaczysz „Brak pozycji GPS — poczekaj na fix…”.
 
 ### Numeracja po aktywnych punktach (v3.9)
 
