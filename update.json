@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "4.1",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.1/Grzybobranie-v4.1.apk",
-  "sha256": "1c8cc9ea5d6dd0c4f7abab511cddf7ad336fa4df373b409747b0ff0e4a0d7057",
-  "notes": "Opisy osób i punktów POI poza ekranem są teraz w całości widoczne przy krawędziach mapy, także na tablecie i bez własnej pozycji GPS. Oczko w dolnej belce pokazuje albo ukrywa osobę lub POI na mapie (tylko na Twoim telefonie), a belka dopisuje liczbę ukrytych, np. Śledzę 2 obiekty (1 ukryta)."
+  "versionCode": 45,
+  "versionName": "4.2",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.2/Grzybobranie-v4.2.apk",
+  "sha256": "c4bdaa1f4e091d8b3ec620a463c3f3bba9a928d02ee7c5d3d3463e760a42cf92",
+  "notes": "Po lewej stronie oczka w dolnej belce jest teraz ikona dymka: pokazuje albo ukrywa dymek opisu osoby lub POI na mapie (tylko na Twoim telefonie). Po ukryciu opisu zostaje sama ikona — znacznik osoby albo pinezka."
 }
