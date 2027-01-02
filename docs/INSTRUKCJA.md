@@ -1,8 +1,8 @@
-# Grzybobranie v4.3 — instrukcja obsługi
+# Grzybobranie v4.4 — instrukcja obsługi
 
-Wersja aplikacji: **4.3** (versionCode 46) • Data instrukcji: 2 stycznia 2027 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
+Wersja aplikacji: **4.4** (versionCode 47) • Data instrukcji: 2 stycznia 2027 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
 
-![Ekran główny Grzybobrania v4.3](img/01-ekran-glowny.jpg)
+![Ekran główny Grzybobrania v4.4](img/01-ekran-glowny.jpg)
 
 ## Spis treści
 
@@ -35,7 +35,7 @@ Wersja aplikacji: **4.3** (versionCode 46) • Data instrukcji: 2 stycznia 2027 
 
 **Do czego służy aplikacja?** Grzybobranie pokazuje na mapie lasu Twoją pozycję oraz pozycje osób z Twojej zamkniętej grupy — z odległością i azymutem (kierunkiem) do każdej osoby i do wspólnych punktów, np. auta. Pozycje wymieniane są tylko w czasie sesji (Start–Stop, u większości osób startującej automatycznie) i są szyfrowane kodem grupy.
 
-Uwaga o ilustracjach: rysunki ekranów są wizualizacjami odwzorowanymi z interfejsu wersji 4.3, a nie zrzutami z konkretnego telefonu. Nazwy przycisków i komunikatów są zgodne z aplikacją, dane na rysunkach są przykładowe, a wygląd mapy może się lekko różnić zależnie od telefonu i podkładu.
+Uwaga o ilustracjach: rysunki ekranów są wizualizacjami odwzorowanymi z interfejsu wersji 4.4, a nie zrzutami z konkretnego telefonu. Nazwy przycisków i komunikatów są zgodne z aplikacją, dane na rysunkach są przykładowe, a wygląd mapy może się lekko różnić zależnie od telefonu i podkładu.
 
 ## 1. Instalacja, pierwsze uruchomienie i aktualizacje
 
@@ -79,7 +79,7 @@ Od v2.0 aplikacja aktualizuje się z GitHub Releases (repozytorium KickAssPL/grz
 
 - **Kolorowe kółko z inicjałem** — osoba; przerywana linia z grotem i odległością prowadzi do niej. Szary znacznik = pozycja starsza niż 2 minuty.
 
-- **Czerwona pinezka** — punkt POI, czubek dokładnie w miejscu punktu, nazwa pod pinezką albo w białym **dymku** „nazwa • odległość”, gdy punkty się nakładają. Dotknięcie pinezki, dymka, etykiety osoby albo wskaźnika krawędzi otwiera menu tego obiektu.
+- **Ikona punktu** — punkt POI pokazuje przypisaną ikonę z menu zakładania (emoji na jasnym kole albo symbol militarny), wyśrodkowaną dokładnie w miejscu punktu; nazwa pod ikoną albo w białym **dymku** „nazwa • odległość”, gdy punkty się nakładają. Dotknięcie ikony, dymka, etykiety osoby albo wskaźnika krawędzi otwiera menu tego obiektu.
 
 - Obiekt **poza ekranem** dostaje strzałkę przy krawędzi mapy, między górną a dolną belką, z etykietą „nazwa • odległość” w całości widoczną na ekranie (też na tablecie i bez własnej pozycji GPS — wtedy sama nazwa).
 
@@ -207,7 +207,7 @@ Ostatnie pozycje zapisują się per klucz grupy — po przełączeniu klucza wid
 
 ### Panel azymutów
 
-Dolna belka: **„Śledzę 1 osobę / 2 osoby / 5 osób”**, z punktami **„Śledzę N obiektów”**. Dotknięcie rozwija listę (najpierw punkty, potem osoby), ponowne zwija. Każdy wiersz: **strzałka kierunku** względem telefonu (obracaj się, aż będzie w górę, i idź przed siebie; bez kompasu względem północy), nazwa, odległość, azymut z kierunkiem świata, wiek i dokładność pozycji, „od: nazwa autora” przy cudzym punkcie przycisk **dymka** (po lewej stronie oka), który pokazuje albo ukrywa dymek/etykietę opisu obiektu na mapie — po ukryciu zostaje sama ikona (znacznik osoby albo pinezka, bez opisu, wskaźnika krawędzi i linii azymutu; wiersz dopisuje „dymek ukryty”), oraz przycisk **oka**, który pokazuje albo ukrywa obiekt na mapie (ukryty wiersz jest przyciemniony, oko przekreślone; ukrycie działa tylko na Twoim telefonie). Gdy coś jest ukryte, belka dopisuje np. **„Śledzę 2 obiekty (1 ukryta)”**. W górnym wierszu rozwiniętej belki są też zbiorcze ikony **dymka** i **oka** dla wszystkich osób/obiektów naraz: gdy wszystkie są pokazane, klik ukrywa wszystkie, a gdy cokolwiek jest ukryte, klik pokazuje wszystkie. Przejście mapy do obiektu jest w jego menu pod **POKAŻ NA MAPIE** (klik opisu wiersza) i przy okazji odkrywa ukryty obiekt.
+Dolna belka: **„Śledzę 1 osobę / 2 osoby / 5 osób”**, z punktami **„Śledzę N obiektów”**. Dotknięcie rozwija listę (najpierw punkty, potem osoby), ponowne zwija. Każdy wiersz: **strzałka kierunku** względem telefonu (obracaj się, aż będzie w górę, i idź przed siebie; bez kompasu względem północy), nazwa, odległość, azymut z kierunkiem świata, wiek i dokładność pozycji, „od: nazwa autora” przy cudzym punkcie przycisk **dymka** (po lewej stronie oka), który pokazuje albo ukrywa dymek/etykietę opisu obiektu na mapie — po ukryciu zostaje sama ikona (znacznik osoby albo ikona punktu, bez opisu, wskaźnika krawędzi i linii azymutu; wiersz dopisuje „dymek ukryty”), oraz przycisk **oka**, który pokazuje albo ukrywa obiekt na mapie (ukryty wiersz jest przyciemniony, oko przekreślone; ukrycie działa tylko na Twoim telefonie). Gdy coś jest ukryte, belka dopisuje np. **„Śledzę 2 obiekty (1 ukryta)”**. W górnym wierszu rozwiniętej belki są też zbiorcze ikony **dymka** i **oka** dla wszystkich osób/obiektów naraz: gdy wszystkie są pokazane, klik ukrywa wszystkie, a gdy cokolwiek jest ukryte, klik pokazuje wszystkie. Przejście mapy do obiektu jest w jego menu pod **POKAŻ NA MAPIE** (klik opisu wiersza) i przy okazji odkrywa ukryty obiekt.
 
 ![Rozwinięty panel Śledzę](img/05-panel-sledze.jpg)
 
@@ -221,7 +221,7 @@ Punkty oznaczają miejsca: auto, grzybowe miejsce, obóz, wodę. **Są wspólne 
 
 - Stań w miejscu (np. przy aucie), menu ☰ → pinezka **Punkty na mapie**.
 
-- **Dodaj punkt bieżącą pozycją** — pierwszy punkt proponuje **AUTO** z ikoną auta, kolejne **Pkt 01, Pkt 02…** Nazwę zmienisz, ikonę wybierzesz z zestawu: auto, grzyb, pinezka, parking, dom, namiot, drzewo, gwiazdka, ogień, kropla.
+- **Dodaj punkt bieżącą pozycją** — pierwszy punkt proponuje **AUTO** z ikoną auta, kolejne **Pkt 01, Pkt 02…** Nazwę zmienisz, ikonę wybierzesz z zestawu: auto, grzyb, celownik, parking, dom, namiot, drzewo, gwiazdka, ogień, kropla. Przycisk **Ikony militarne** otwiera dodatkowe menu z podglądem 24 symboli militarnych (przyjaciel, przeciwnik, piechota, pancerne, artyleria, rozpoznanie, medyczne, dowództwo itd.) — klik wybiera symbol, a jego podgląd i nazwa pokazują się obok przycisku. Wybrana ikona jest widoczna na mapie w miejscu punktu i synchronizuje się z grupą jak pozostałe.
 
 - Komunikat pokaże dokładność, np. „Dodano punkt AUTO ±5 m”. Bez fixa GPS zobaczysz „Brak pozycji GPS — poczekaj na fix…”.
 
@@ -243,7 +243,7 @@ Przesuń mapę — na środku pojawi się czerwony krzyżyk „dotknij krzyżyka
 
 ## 9. Menu punktu, nawigacja i dymki
 
-Menu punktu otworzysz z listy punktów, z panelu oraz **dotykając pinezki albo dymka na mapie**. Pokazuje odległość, azymut, czas zaznaczenia i autora oraz:
+Menu punktu otworzysz z listy punktów, z panelu oraz **dotykając ikony punktu albo dymka na mapie**. Pokazuje odległość, azymut, czas zaznaczenia i autora oraz:
 
 - **➤ NAWIGUJ** — tryb nawigacji do punktu (też do osoby z jej menu).
 
@@ -257,7 +257,7 @@ U góry mapy pojawia się baner z dużą czerwoną strzałką obracającą się 
 
 ### Dymki opisów
 
-Gdy pinezki i opisy nakładają się, białe dymki „nazwa • odległość” rozsuwają się wokół skupiska z ogonkami do pinezek i nie nakładają się na siebie ani na etykiety osób — także przy obrocie mapy. Samotny punkt ma opis pod pinezką. Dymek jest dotykalny jak pinezka.
+Gdy ikony punktów i opisy nakładają się, białe dymki „nazwa • odległość” rozsuwają się wokół skupiska z ogonkami do ikon i nie nakładają się na siebie ani na etykiety osób — także przy obrocie mapy. Samotny punkt ma opis pod ikoną. Dymek jest dotykalny jak ikona.
 
 Punkty nie są prywatne i nie zapisują trasy ani eksportu GPX/KML. **Każdy użytkownik może zmieniać i usuwać tylko punkty POI, które osobiście założył** (v4.0): przy cudzym punkcie menu pokazuje tylko NAWIGUJ i POKAŻ NA MAPIE, a edycja, nadpisanie pozycji i usunięcie są dostępne wyłącznie właścicielowi. Próba zmiany cudzego punktu ze starszej wersji aplikacji jest ignorowana przez pozostałe telefony.
 
@@ -306,7 +306,7 @@ Po obróceniu telefonu belka zostaje jednowierszowa (kropka, klucz, GPS), panel 
 
 - Po zaparkowaniu dodaj punkt AUTO bieżącą pozycją i poczekaj na dokładność kilku metrów.
 
-- W lesie dotknij pinezki AUTO albo rozwiń panel i wybierz **NAWIGUJ**.
+- W lesie dotknij ikony AUTO albo rozwiń panel i wybierz **NAWIGUJ**.
 
 - Idź tak, by czerwona strzałka banera wskazywała w górę; odległość maleje, azymut prowadzi w linii prostej — wybieraj przejścia po drogach z mapy.
 
@@ -352,7 +352,7 @@ Załóż klucze „Rodzina” i „Znajomi”, wyślij każdy kod tylko właści
 | Start / Stop, ▾, ✕ | Sesja grupy; praca w tle; zamknięcie z potwierdzeniem. |
 | ☰ → Warstwy / Pinezka / Osoby / Radar / Celownik / + − / Zębatka | Mapa i offline; punkty; osoby; wymuszenie odczytu; moja pozycja; zoom; Technikalia. |
 | Dopasowanie widoku / celownik przy ☰ | Objąć śledzonych / wrócić do mnie; widoczne tylko, gdy potrzebne. |
-| Dolna belka, oko, dymek/pinezka | Panel azymutów; pokaż na mapie; menu obiektu z NAWIGUJ. |
+| Dolna belka, oko, dymek/ikona | Panel azymutów; pokaż na mapie; menu obiektu z NAWIGUJ. |
 | Krzyżyk na środku mapy | Dotknij, aby dodać punkt w tym miejscu. |
 
-Historia w skrócie: v1.7 obrót i offline, v2.0 autoupdate, v2.4 autostart, v2.7 klucze i dymki, v3.1 radar, v3.4 nawigacja i układ poziomy, v3.5 Technikalia, v3.8 dopasowanie widoku, v3.9 numeracja po aktywnych punktach, v4.0 zmiana/usuwanie POI tylko przez właściciela, v4.1 opisy na krawędziach i oczko pokaż/ukryj, v4.2 ikona dymka pokaż/ukryj opis, v4.3 zbiorczy dymek i oczko w górnym wierszu belki. Grzybobranie v4.3 (versionCode 46). Mapy: OpenStreetMap, OpenTopoMap, Geoportal, Esri, Bank Danych o Lasach. Instrukcję przygotowała Doda, 31 grudnia 2026 r.
+Historia w skrócie: v1.7 obrót i offline, v2.0 autoupdate, v2.4 autostart, v2.7 klucze i dymki, v3.1 radar, v3.4 nawigacja i układ poziomy, v3.5 Technikalia, v3.8 dopasowanie widoku, v3.9 numeracja po aktywnych punktach, v4.0 zmiana/usuwanie POI tylko przez właściciela, v4.1 opisy na krawędziach i oczko pokaż/ukryj, v4.2 ikona dymka pokaż/ukryj opis, v4.4 zbiorczy dymek i oczko w górnym wierszu belki. Grzybobranie v4.4 (versionCode 47). Mapy: OpenStreetMap, OpenTopoMap, Geoportal, Esri, Bank Danych o Lasach. Instrukcję przygotowała Doda, 31 grudnia 2026 r.
