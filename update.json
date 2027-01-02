@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "5.3",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v5.3/Grzybobranie-v5.3.apk",
-  "sha256": "5160adb3a852c97b02a2286e4b85ac9d4d906b38a8e84b1eca1c4b655e7e7fd2",
-  "notes": "Ikony POI bez białych okręgów, wyśrodkowane w namiarze."
+  "versionCode": 57,
+  "versionName": "5.4",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v5.4/Grzybobranie-v5.4.apk",
+  "sha256": "53425cb614bb8200028815374cfd6ec594b2d90924acbf7660159800ad92c5f8",
+  "notes": "Właściciel pod nazwą każdego POI."
 }
