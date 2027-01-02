@@ -1,6 +1,6 @@
-# Grzybobranie v5.4 — instrukcja obsługi
+# Grzybobranie v5.5 — instrukcja obsługi
 
-Wersja aplikacji: **5.4** (versionCode 57) • Data instrukcji: 2 stycznia 2027 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
+Wersja aplikacji: **5.5** (versionCode 58) • Data instrukcji: 2 stycznia 2027 r. • Przygotowała: **Doda** dla Konrada • Wymaga: Android 8.0 lub nowszy, GPS, internet do wymiany pozycji i pobierania map.
 
 ![Ekran główny Grzybobrania v4.4](img/01-ekran-glowny.jpg)
 
@@ -355,4 +355,4 @@ Załóż klucze „Rodzina” i „Znajomi”, wyślij każdy kod tylko właści
 | Dolna belka, oko, dymek/ikona | Panel azymutów; pokaż na mapie; menu obiektu z NAWIGUJ. |
 | Krzyżyk na środku mapy | Dotknij, aby dodać punkt w tym miejscu. |
 
-Historia w skrócie: v1.7 obrót i offline, v2.0 autoupdate, v2.4 autostart, v2.7 klucze i dymki, v3.1 radar, v3.4 nawigacja i układ poziomy, v3.5 Technikalia, v3.8 dopasowanie widoku, v3.9 numeracja po aktywnych punktach, v4.0 zmiana/usuwanie POI tylko przez właściciela, v4.1 opisy na krawędziach i oczko pokaż/ukryj, v4.2 ikona dymka pokaż/ukryj opis, v4.3 zbiorczy dymek i oczko w górnym wierszu belki, v4.4 ikona punktu na mapie, v4.5 auta i sortowanie listy, v4.6 wyróżniki AUTO01/AUTO02, usuwanie cudzego POI za zgodą właściciela i usunięte ikony militarne, v4.7 optymalizacja działania, v4.8 usprawnienia nawigacji, v4.9 usprawnienia mapy, v5.0–v5.1 optymalizacja, v5.2 synchronizacja nazw POI, v5.3 ikony POI bez białych okręgów, v5.4 właściciel pod nazwą każdego POI. Grzybobranie v5.4 (versionCode 57). Mapy: OpenStreetMap, OpenTopoMap, Geoportal, Esri, Bank Danych o Lasach. Instrukcję przygotowała Doda, 31 grudnia 2026 r.
+Historia w skrócie: v1.7 obrót i offline, v2.0 autoupdate, v2.4 autostart, v2.7 klucze i dymki, v3.1 radar, v3.4 nawigacja i układ poziomy, v3.5 Technikalia, v3.8 dopasowanie widoku, v3.9 numeracja po aktywnych punktach, v4.0 zmiana/usuwanie POI tylko przez właściciela, v4.1 opisy na krawędziach i oczko pokaż/ukryj, v4.2 ikona dymka pokaż/ukryj opis, v4.3 zbiorczy dymek i oczko w górnym wierszu belki, v4.4 ikona punktu na mapie, v4.5 auta i sortowanie listy, v4.6 wyróżniki AUTO01/AUTO02, usuwanie cudzego POI za zgodą właściciela i usunięte ikony militarne, v4.7 optymalizacja działania, v4.8 usprawnienia nawigacji, v4.9 usprawnienia mapy, v5.0–v5.1 optymalizacja, v5.2 synchronizacja nazw POI, v5.3 ikony POI bez białych okręgów, v5.4 właściciel pod nazwą każdego POI, v5.5 azymut i odległość pod ikoną oka. Grzybobranie v5.5 (versionCode 58). Mapy: OpenStreetMap, OpenTopoMap, Geoportal, Esri, Bank Danych o Lasach. Instrukcję przygotowała Doda, 31 grudnia 2026 r.

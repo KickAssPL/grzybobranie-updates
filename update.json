@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "5.4",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v5.4/Grzybobranie-v5.4.apk",
-  "sha256": "53425cb614bb8200028815374cfd6ec594b2d90924acbf7660159800ad92c5f8",
-  "notes": "Właściciel pod nazwą każdego POI."
+  "versionCode": 58,
+  "versionName": "5.5",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v5.5/Grzybobranie-v5.5.apk",
+  "sha256": "fa336c615146c052f9b1acb335a9cee6a2a1b3c90287dd549b2b9488104f2c4b",
+  "notes": "Azymut i odległość pokazuje ikona oka, nie dymka."
 }
