@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "5.5",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v5.5/Grzybobranie-v5.5.apk",
-  "sha256": "68e4c91addf80d9f344c6c7da4b83ad360377ecacca09f1a63fabbdc00125dc1",
-  "notes": "Nowa ikona azymutu obok dymka i oka: pokazuje linię azymutu z odległością."
+  "versionCode": 60,
+  "versionName": "6.0",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v6.0/Grzybobranie-v6.0.apk",
+  "sha256": "d689324faab0cda6576f832cf56ae0626b372fd3021a44620a2a5ac398595d9a",
+  "notes": "Optymalizacja pamięci i szybkości: szybsza mapa, mniejsze zużycie baterii i transferu."
 }
