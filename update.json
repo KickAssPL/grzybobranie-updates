@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "4.6",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.6/Grzybobranie-v4.6.apk",
-  "sha256": "1e2121ea526144c99397aee255aa4e794313733e5b5752cb616e8a56eb42df1c",
-  "notes": "Kilka AUTO tej samej osoby dostaje wyróżniki AUTO01, AUTO02…; nazwa AUTO zawsze kapitalikami. Cudzy punkt POI można usunąć za zgodą właściciela: w menu punktu „USUŃ (ZA ZGODĄ WŁAŚCICIELA)”, właściciel zatwierdza albo odrzuca prośbę. Ikony militarne usunięte — punkty mają ikony emoji."
+  "versionCode": 50,
+  "versionName": "4.7",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.7/Grzybobranie-v4.7.apk",
+  "sha256": "a5ad36fb3486460458120eeea03e4834b3dd5208c0cfb16537587887e7fc4705",
+  "notes": "Optymalizacja działania."
 }
