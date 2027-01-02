@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "4.5",
-  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.5/Grzybobranie-v4.5.apk",
-  "sha256": "630d4e6338b1765334b90ae995b725d48a9d8375ae69e02d0ea44443d28293c7",
-  "notes": "Auta i lista: w dymku auta właściciel w linii pod nazwą AUTO, sortowanie listy AUTO/przypięte, osoby, pozostałe POI, lokalne przypinanie swojego auta na górze listy. Duplikaty nazw użytkowników i POI blokowane (poza AUTO). Belkę zamyka kliknięcie w mapę, lista maks. 2/5 ekranu z przewijaniem, środek mapy podniesiony nad belkę. Po instalacji pokazuje się informacja o zmianach."
+  "versionCode": 49,
+  "versionName": "4.6",
+  "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v4.6/Grzybobranie-v4.6.apk",
+  "sha256": "1e2121ea526144c99397aee255aa4e794313733e5b5752cb616e8a56eb42df1c",
+  "notes": "Kilka AUTO tej samej osoby dostaje wyróżniki AUTO01, AUTO02…; nazwa AUTO zawsze kapitalikami. Cudzy punkt POI można usunąć za zgodą właściciela: w menu punktu „USUŃ (ZA ZGODĄ WŁAŚCICIELA)”, właściciel zatwierdza albo odrzuca prośbę. Ikony militarne usunięte — punkty mają ikony emoji."
 }
