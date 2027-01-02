@@ -2,6 +2,6 @@
   "versionCode": 58,
   "versionName": "5.5",
   "apkUrl": "https://github.com/KickAssPL/grzybobranie-updates/releases/download/v5.5/Grzybobranie-v5.5.apk",
-  "sha256": "fa336c615146c052f9b1acb335a9cee6a2a1b3c90287dd549b2b9488104f2c4b",
-  "notes": "Azymut i odległość pokazuje ikona oka, nie dymka."
+  "sha256": "f106d99ceb5e12c6ea420db401fed2fe127a925cc1d4fbb076906997f6b3be86",
+  "notes": "Nowa ikona azymutu obok dymka i oka: pokazuje linię azymutu z odległością."
 }
